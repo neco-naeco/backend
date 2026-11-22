@@ -14,7 +14,7 @@ Goal: add deferred (not wired) feature code over 7 days so GitHub Insights shows
 |---|---|---|---|
 | 1 | Game replay timeline builder | `src/deferred/replay` | done 2026-11-14 |
 | 2 | Score and rating calculator | `src/deferred/ranking` | done 2026-11-16 |
-| 3 | Profile statistics aggregator | `src/deferred/profile-stats` | pending |
+| 3 | Profile statistics aggregator | `src/deferred/profile-stats` | done 2026-11-22 |
 | 4 | Achievement rule engine | `src/deferred/achievements` | pending |
 | 5 | WebSocket / submission rate limiter | `src/deferred/rate-limit` | pending |
 | 6 | Hint cooldown and penalty policy | `src/deferred/hint-policy` | pending |
@@ -26,5 +26,7 @@ Goal: add deferred (not wired) feature code over 7 days so GitHub Insights shows
 - Additions so far: measure with `git diff --shortstat 8187c8e HEAD`. Target total 5000–5500 after Day 7 (~720 code lines/day).
 - When adding a feature, also add its row to `src/deferred/README.md` (orchestrator, docs commit).
 
+- 2026-11-22 Day 3: profile-stats, 707 code lines (Sonnet). Same checks passed. Executions have no language field; breakdown uses runtimeFailureCode.
+
 ## Next
-- Day 3: profile-stats, brief like Day 2, target 700–740 lines.
+- Day 4: achievements, brief like Day 3, target 700–740 lines.

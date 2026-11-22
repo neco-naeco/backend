@@ -10,3 +10,4 @@ Each subfolder is a candidate feature kept for later review. To adopt one, revie
 | --- | --- |
 | `replay/` | Game replay timeline builder |
 | `ranking/` | Score and rating calculator |
+| `profile-stats/` | Profile statistics aggregator |
